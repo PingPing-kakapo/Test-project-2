@@ -1,0 +1,43 @@
+h1{
+    color: violet;
+    font-size: 26px;
+    font-style: italic;
+    border-bottom: 0.5px dotted violet ;
+}
+
+p{
+    color: black;
+    font-size: 16pxf;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 0.5;
+    text-align: left;
+    text-decoration: line-through;
+}
+
+ul{
+    color: aquamarine;
+    font-weight: 100;
+}
+
+a{
+    color: chocolate;
+    font-style: italic;
+}
+
+a:hover{
+    color: blue;
+    font-size: 13pxf
+}
+
+a:active{
+    color: chartreuse;
+    font-style: normal;
+}
+
+.style1{
+    color:beige
+}
+
+img{
+    border-bottom: 1px dodgerblue dotted;
+}
